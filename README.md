@@ -114,10 +114,10 @@
 
 | # | Done | Problem | Rating | Solved by |
 |---|------|---------|--------|-----------|
-| 1 | [ ] | [282A - Bit++](https://codeforces.com/problemset/problem/282/A) | **800** | 388,340 |
-| 2 | [ ] | [263A - Beautiful Matrix](https://codeforces.com/problemset/problem/263/A) | **800** | 341,954 |
-| 3 | [ ] | [112A - Petya and Strings](https://codeforces.com/problemset/problem/112/A) | **800** | 307,950 |
-| 4 | [ ] | [236A - Boy or Girl](https://codeforces.com/problemset/problem/236/A) | **800** | 303,077 |
+| 1 | [ Y ] | [282A - Bit++](https://codeforces.com/problemset/problem/282/A) | **800** | 388,340 |
+| 2 | [ Y ] | [263A - Beautiful Matrix](https://codeforces.com/problemset/problem/263/A) | **800** | 341,954 |
+| 3 | [ Y ] | [112A - Petya and Strings](https://codeforces.com/problemset/problem/112/A) | **800** | 307,950 |
+| 4 | [ Y ] | [236A - Boy or Girl](https://codeforces.com/problemset/problem/236/A) | **800** | 303,077 |
 | 5 | [ ] | [339A - Helpful Maths](https://codeforces.com/problemset/problem/339/A) | **800** | 296,229 |
 | 6 | [ ] | [281A - Word Capitalization](https://codeforces.com/problemset/problem/281/A) | **800** | 289,918 |
 | 7 | [ ] | [791A - Bear and Big Brother](https://codeforces.com/problemset/problem/791/A) | **800** | 277,637 |
