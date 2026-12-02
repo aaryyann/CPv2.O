@@ -1,0 +1,11 @@
+# Ignore everything
+*
+
+# Still look inside folders (otherwise Git never sees the .cpp files in them)
+!*/
+
+# Track C++ source files
+!*.cpp
+
+# Track this file too
+!.gitignore
