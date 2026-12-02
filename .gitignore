@@ -9,3 +9,5 @@
 
 # Track this file too
 !.gitignore
+
+!README.md
