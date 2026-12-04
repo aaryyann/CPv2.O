@@ -118,12 +118,12 @@
 | 2 | ✅ | [263A - Beautiful Matrix](https://codeforces.com/problemset/problem/263/A) | **800** | 341,954 |
 | 3 | ✅ | [112A - Petya and Strings](https://codeforces.com/problemset/problem/112/A) | **800** | 307,950 |
 | 4 | ✅ | [236A - Boy or Girl](https://codeforces.com/problemset/problem/236/A) | **800** | 303,077 |
-| 5 | [ ] | [339A - Helpful Maths](https://codeforces.com/problemset/problem/339/A) | **800** | 296,229 |
-| 6 | [ ] | [281A - Word Capitalization](https://codeforces.com/problemset/problem/281/A) | **800** | 289,918 |
-| 7 | [ ] | [791A - Bear and Big Brother](https://codeforces.com/problemset/problem/791/A) | **800** | 277,637 |
-| 8 | [ ] | [266A - Stones on the Table](https://codeforces.com/problemset/problem/266/A) | **800** | 262,290 |
-| 9 | [ ] | [546A - Soldier and Bananas](https://codeforces.com/problemset/problem/546/A) | **800** | 254,189 |
-| 10 | [ ] | [59A - Word](https://codeforces.com/problemset/problem/59/A) | **800** | 245,053 |
+| 5 | ✅ | [339A - Helpful Maths](https://codeforces.com/problemset/problem/339/A) | **800** | 296,229 |
+| 6 | ✅ | [281A - Word Capitalization](https://codeforces.com/problemset/problem/281/A) | **800** | 289,918 |
+| 7 | ✅ | [791A - Bear and Big Brother](https://codeforces.com/problemset/problem/791/A) | **800** | 277,637 |
+| 8 | ✅ | [266A - Stones on the Table](https://codeforces.com/problemset/problem/266/A) | **800** | 262,290 |
+| 9 | ✅ | [546A - Soldier and Bananas](https://codeforces.com/problemset/problem/546/A) | **800** | 254,189 |
+| 10 | ✅ | [59A - Word](https://codeforces.com/problemset/problem/59/A) | **800** | 245,053 |
 
 ## 1.2 Math Basics  `[800-1000]`
 
@@ -131,12 +131,12 @@
 
 | # | Done | Problem | Rating | Solved by |
 |---|------|---------|--------|-----------|
-| 1 | [ ] | [4A - Watermelon](https://codeforces.com/problemset/problem/4/A) | **800** | 747,120 |
-| 2 | [ ] | [50A - Domino piling](https://codeforces.com/problemset/problem/50/A) | **800** | 344,801 |
-| 3 | [ ] | [1A - Theatre Square](https://codeforces.com/problemset/problem/1/A) | **1000** | 338,286 |
-| 4 | [ ] | [617A - Elephant](https://codeforces.com/problemset/problem/617/A) | **800** | 271,413 |
-| 5 | [ ] | [69A - Young Physicist](https://codeforces.com/problemset/problem/69/A) | **1000** | 213,270 |
-| 6 | [ ] | [486A - Calculating Function](https://codeforces.com/problemset/problem/486/A) | **800** | 166,242 |
+| 1 | ✅ | [4A - Watermelon](https://codeforces.com/problemset/problem/4/A) | **800** | 747,120 |
+| 2 | ✅ | [50A - Domino piling](https://codeforces.com/problemset/problem/50/A) | **800** | 344,801 |
+| 3 | ✅ | [1A - Theatre Square](https://codeforces.com/problemset/problem/1/A) | **1000** | 338,286 |
+| 4 | ✅ | [617A - Elephant](https://codeforces.com/problemset/problem/617/A) | **800** | 271,413 |
+| 5 | ✅ | [69A - Young Physicist](https://codeforces.com/problemset/problem/69/A) | **1000** | 213,270 |
+| 6 | ✅ | [486A - Calculating Function](https://codeforces.com/problemset/problem/486/A) | **800** | 166,242 |
 | 7 | [ ] | [200B - Drinks](https://codeforces.com/problemset/problem/200/B) | **800** | 157,875 |
 | 8 | [ ] | [318A - Even Odds](https://codeforces.com/problemset/problem/318/A) | **900** | 151,088 |
 | 9 | [ ] | [1328A - Divisibility Problem](https://codeforces.com/problemset/problem/1328/A) | **800** | 141,086 |
