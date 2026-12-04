@@ -5,9 +5,9 @@ using namespace std;
 int main() {
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
-    int m , n ;
-    cin >> m >> n ;
+    ll x;
+    cin >> x;
 
-    cout << (m * n)/2;
+    cout << (x % 5 == 0 ? x / 5 : (x / 5) + 1);
     return 0 ;
 }
