@@ -137,10 +137,10 @@
 | 4 | ✅ | [617A - Elephant](https://codeforces.com/problemset/problem/617/A) | **800** | 271,413 |
 | 5 | ✅ | [69A - Young Physicist](https://codeforces.com/problemset/problem/69/A) | **1000** | 213,270 |
 | 6 | ✅ | [486A - Calculating Function](https://codeforces.com/problemset/problem/486/A) | **800** | 166,242 |
-| 7 | [ ] | [200B - Drinks](https://codeforces.com/problemset/problem/200/B) | **800** | 157,875 |
-| 8 | [ ] | [318A - Even Odds](https://codeforces.com/problemset/problem/318/A) | **900** | 151,088 |
-| 9 | [ ] | [1328A - Divisibility Problem](https://codeforces.com/problemset/problem/1328/A) | **800** | 141,086 |
-| 10 | [ ] | [479A - Expression](https://codeforces.com/problemset/problem/479/A) | **1000** | 117,964 |
+| 7 | ✅ | [200B - Drinks](https://codeforces.com/problemset/problem/200/B) | **800** | 157,875 |
+| 8 | ✅ | [318A - Even Odds](https://codeforces.com/problemset/problem/318/A) | **900** | 151,088 |
+| 9 | ✅ | [1328A - Divisibility Problem](https://codeforces.com/problemset/problem/1328/A) | **800** | 141,086 |
+| 10 | ✅ | [479A - Expression](https://codeforces.com/problemset/problem/479/A) | **1000** | 117,964 |
 
 ## 1.3 Strings Basics  `[800-1000]`
 
