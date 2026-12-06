@@ -148,10 +148,10 @@
 
 | # | Done | Problem | Rating | Solved by |
 |---|------|---------|--------|-----------|
-| 1 | [ ] | [71A - Way Too Long Words](https://codeforces.com/problemset/problem/71/A) | **800** | 543,087 |
-| 2 | [ ] | [118A - String Task](https://codeforces.com/problemset/problem/118/A) | **1000** | 243,891 |
-| 3 | [ ] | [734A - Anton and Danik](https://codeforces.com/problemset/problem/734/A) | **800** | 209,427 |
-| 4 | [ ] | [96A - Football](https://codeforces.com/problemset/problem/96/A) | **900** | 205,040 |
+| 1 | ✅ | [71A - Way Too Long Words](https://codeforces.com/problemset/problem/71/A) | **800** | 543,087 |
+| 2 | ✅ | [118A - String Task](https://codeforces.com/problemset/problem/118/A) | **1000** | 243,891 |
+| 3 | ✅ | [734A - Anton and Danik](https://codeforces.com/problemset/problem/734/A) | **800** | 209,427 |
+| 4 | ✅ | [96A - Football](https://codeforces.com/problemset/problem/96/A) | **900** | 205,040 |
 | 5 | [ ] | [41A - Translation](https://codeforces.com/problemset/problem/41/A) | **800** | 202,392 |
 | 6 | [ ] | [58A - Chat room](https://codeforces.com/problemset/problem/58/A) | **1000** | 163,893 |
 | 7 | [ ] | [520A - Pangram](https://codeforces.com/problemset/problem/520/A) | **800** | 136,116 |
