@@ -156,8 +156,8 @@
 | 6 | ✅ | [58A - Chat room](https://codeforces.com/problemset/problem/58/A) | **1000** | 163,893 |
 | 7 | ✅ | [520A - Pangram](https://codeforces.com/problemset/problem/520/A) | **800** | 136,116 |
 | 8 | ✅ | [785A - Anton and Polyhedrons](https://codeforces.com/problemset/problem/785/A) | **800** | 116,962 |
-| 9 | [ ] | [208A - Dubstep](https://codeforces.com/problemset/problem/208/A) | **900** | 109,480 |
-| 10 | [ ] | [141A - Amusing Joke](https://codeforces.com/problemset/problem/141/A) | **800** | 106,803 |
+| 9 | ✅ | [208A - Dubstep](https://codeforces.com/problemset/problem/208/A) | **900** | 109,480 |
+| 10 | ✅ | [141A - Amusing Joke](https://codeforces.com/problemset/problem/141/A) | **800** | 106,803 |
 
 ## 1.4 Greedy Intro  `[900-1100]`
 
@@ -165,8 +165,8 @@
 
 | # | Done | Problem | Rating | Solved by |
 |---|------|---------|--------|-----------|
-| 1 | [ ] | [160A - Twins](https://codeforces.com/problemset/problem/160/A) | **900** | 154,349 |
-| 2 | [ ] | [405A - Gravity Flip](https://codeforces.com/problemset/problem/405/A) | **900** | 133,619 |
+| 1 | ✅ | [160A - Twins](https://codeforces.com/problemset/problem/160/A) | **900** | 154,349 |
+| 2 | ✅ | [405A - Gravity Flip](https://codeforces.com/problemset/problem/405/A) | **900** | 133,619 |
 | 3 | [ ] | [230A - Dragons](https://codeforces.com/problemset/problem/230/A) | **1000** | 105,420 |
 | 4 | [ ] | [337A - Puzzles](https://codeforces.com/problemset/problem/337/A) | **900** | 99,818 |
 | 5 | [ ] | [34B - Sale](https://codeforces.com/problemset/problem/34/B) | **900** | 70,140 |
