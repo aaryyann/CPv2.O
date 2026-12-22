@@ -167,12 +167,12 @@
 |---|------|---------|--------|-----------|
 | 1 | ✅ | [160A - Twins](https://codeforces.com/problemset/problem/160/A) | **900** | 154,349 |
 | 2 | ✅ | [405A - Gravity Flip](https://codeforces.com/problemset/problem/405/A) | **900** | 133,619 |
-| 3 | [ ] | [230A - Dragons](https://codeforces.com/problemset/problem/230/A) | **1000** | 105,420 |
-| 4 | [ ] | [337A - Puzzles](https://codeforces.com/problemset/problem/337/A) | **900** | 99,818 |
-| 5 | [ ] | [34B - Sale](https://codeforces.com/problemset/problem/34/B) | **900** | 70,140 |
-| 6 | [ ] | [1374C - Move Brackets](https://codeforces.com/problemset/problem/1374/C) | **1000** | 69,632 |
-| 7 | [ ] | [1850D - Balanced Round](https://codeforces.com/problemset/problem/1850/D) | **900** | 68,860 |
-| 8 | [ ] | [1837B - Comparison String](https://codeforces.com/problemset/problem/1837/B) | **900** | 57,133 |
+| 3 | ✅ | [230A - Dragons](https://codeforces.com/problemset/problem/230/A) | **1000** | 105,420 |
+| 4 | ✅ | [337A - Puzzles](https://codeforces.com/problemset/problem/337/A) | **900** | 99,818 |
+| 5 | ✅ | [34B - Sale](https://codeforces.com/problemset/problem/34/B) | **900** | 70,140 |
+| 6 | ✅ | [1374C - Move Brackets](https://codeforces.com/problemset/problem/1374/C) | **1000** | 69,632 |
+| 7 | ✅ | [1850D - Balanced Round](https://codeforces.com/problemset/problem/1850/D) | **900** | 68,860 |
+| 8 | ✅ | [1837B - Comparison String](https://codeforces.com/problemset/problem/1837/B) | **900** | 57,133 |
 | 9 | [ ] | [1791D - Distinct Split](https://codeforces.com/problemset/problem/1791/D) | **1000** | 55,748 |
 | 10 | [ ] | [1875A - Jellyfish and Undertale](https://codeforces.com/problemset/problem/1875/A) | **900** | 54,204 |
 
