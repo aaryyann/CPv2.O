@@ -173,8 +173,8 @@
 | 6 | ✅ | [1374C - Move Brackets](https://codeforces.com/problemset/problem/1374/C) | **1000** | 69,632 |
 | 7 | ✅ | [1850D - Balanced Round](https://codeforces.com/problemset/problem/1850/D) | **900** | 68,860 |
 | 8 | ✅ | [1837B - Comparison String](https://codeforces.com/problemset/problem/1837/B) | **900** | 57,133 |
-| 9 | [ ] | [1791D - Distinct Split](https://codeforces.com/problemset/problem/1791/D) | **1000** | 55,748 |
-| 10 | [ ] | [1875A - Jellyfish and Undertale](https://codeforces.com/problemset/problem/1875/A) | **900** | 54,204 |
+| 9 | ✅ | [1791D - Distinct Split](https://codeforces.com/problemset/problem/1791/D) | **1000** | 55,748 |
+| 10 | ✅| [1875A - Jellyfish and Undertale](https://codeforces.com/problemset/problem/1875/A) | **900** | 54,204 |
 
 ## 1.5 Sorting Basics  `[900-1100]`
 
