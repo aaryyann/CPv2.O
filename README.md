@@ -182,10 +182,10 @@
 
 | # | Done | Problem | Rating | Solved by |
 |---|------|---------|--------|-----------|
-| 1 | [ ] | [456A - Laptops](https://codeforces.com/problemset/problem/456/A) | **1100** | 59,585 |
-| 2 | [ ] | [1849B - Monsters](https://codeforces.com/problemset/problem/1849/B) | **1000** | 50,807 |
-| 3 | [ ] | [1859B - Olya and Game with Arrays](https://codeforces.com/problemset/problem/1859/B) | **1000** | 49,657 |
-| 4 | [ ] | [1873E - Building an Aquarium](https://codeforces.com/problemset/problem/1873/E) | **1100** | 49,417 |
+| 1 | ✅ | [456A - Laptops](https://codeforces.com/problemset/problem/456/A) | **1100** | 59,585 |
+| 2 | ✅ | [1849B - Monsters](https://codeforces.com/problemset/problem/1849/B) | **1000** | 50,807 |
+| 3 | ✅ | [1859B - Olya and Game with Arrays](https://codeforces.com/problemset/problem/1859/B) | **1000** | 49,657 |
+| 4 | ✅ | [1873E - Building an Aquarium](https://codeforces.com/problemset/problem/1873/E) | **1100** | 49,417 |
 | 5 | [ ] | [149A - Business trip](https://codeforces.com/problemset/problem/149/A) | **900** | 47,820 |
 | 6 | [ ] | [1791E - Negatives and Positives](https://codeforces.com/problemset/problem/1791/E) | **1100** | 45,399 |
 | 7 | [ ] | [519B - A and B and Compilation Errors](https://codeforces.com/problemset/problem/519/B) | **1100** | 44,889 |
